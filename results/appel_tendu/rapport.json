@@ -1,0 +1,337 @@
+{
+  "fichier": "data/appel_tendu_stereo.wav",
+  "mode": "stereo",
+  "indicateurs": {
+    "duree_appel_s": 70.2,
+    "temps_parole_agent_s": 29.1,
+    "temps_parole_client_s": 21.1,
+    "pct_parole_agent": 41.5,
+    "pct_parole_client": 30.1,
+    "part_agent_dans_conversation": 58.0,
+    "ratio_talk_to_listen_agent": 1.38,
+    "silence_mutuel_s": 23.0,
+    "pct_silence": 32.8,
+    "chevauchement_s": 3.0,
+    "pct_chevauchement": 4.3,
+    "nb_dead_air": 2,
+    "duree_dead_air_s": 10.1,
+    "plus_long_silence_s": 6.6,
+    "nb_tours_de_parole": 14,
+    "nb_interventions_agent": 11,
+    "nb_interventions_client": 9,
+    "duree_moy_intervention_agent_s": 2.6,
+    "duree_moy_intervention_client_s": 2.3,
+    "plus_long_monologue_agent_s": 4.5,
+    "interruptions_par_agent": 3,
+    "interruptions_par_client": 0,
+    "temps_reponse_moyen_agent_s": 2.87,
+    "energie_moy_agent_db": -21.0,
+    "tendance_energie_agent_db_par_min": -0.71,
+    "energie_moy_client_db": -21.6,
+    "tendance_energie_client_db_par_min": 4.33,
+    "mode": "stereo",
+    "score_qualite": 55
+  },
+  "score_qualite": 55,
+  "alertes": [
+    {
+      "message": "Blancs (dead air) >= 3 s détectés : client laissé sans réponse ou mis en attente.",
+      "penalite": 10
+    },
+    {
+      "message": "L'agent interrompt souvent le client (>= 3 fois).",
+      "penalite": 15
+    },
+    {
+      "message": "Temps de réponse moyen de l'agent > 2 s.",
+      "penalite": 10
+    },
+    {
+      "message": "L'énergie de la voix du client augmente nettement : possible tension / insatisfaction.",
+      "penalite": 10
+    }
+  ],
+  "dynamique": {
+    "equilibre_parole": "équilibré",
+    "rythme": "normal",
+    "tension": "tendue",
+    "signes": [
+      "interruptions répétées",
+      "voix du client de plus en plus forte",
+      "blancs prolongés"
+    ],
+    "qualite_globale": "dégradée"
+  },
+  "synthese_textuelle": [
+    "Appel de 70,2 s analysé en mode stereo.",
+    "Pourcentage de parole : agent 41,5 % (29,1 s), client 30,1 % (21,1 s) ; le silence représente 32,8 % de l'appel.",
+    "Silences : 18 pauses, durée médiane 0,57 s, la plus longue 6,6 s. 2 blanc(s) de 10,1 s au total (silence mutuel ≥ 3 s).",
+    "L'agent met en moyenne 2,87 s à répondre (médiane 2,15 s, pire cas 7,38 s).",
+    "Interruptions : 3 par l'agent, 0 par le client ; 14 tours de parole.",
+    "Énergie de la voix du client : en hausse (4,33 dB/min).",
+    "Dynamique : échange équilibré, rythme normal, tension tendue (interruptions répétées, voix du client de plus en plus forte, blancs prolongés).",
+    "Qualité globale dégradée : score 55/100."
+  ],
+  "statistiques": {
+    "interventions_agent_s": {
+      "n": 11,
+      "moyenne": 2.65,
+      "mediane": 2.49,
+      "ecart_type": 1.25,
+      "p90": 4.43,
+      "min": 1.14,
+      "max": 4.49,
+      "total": 29.12
+    },
+    "interventions_client_s": {
+      "n": 9,
+      "moyenne": 2.35,
+      "mediane": 2.01,
+      "ecart_type": 0.85,
+      "p90": 3.91,
+      "min": 1.74,
+      "max": 3.91,
+      "total": 21.13
+    },
+    "pauses_silence_mutuel_s": {
+      "n": 18,
+      "moyenne": 1.28,
+      "mediane": 0.57,
+      "ecart_type": 1.53,
+      "p90": 2.87,
+      "min": 0.39,
+      "max": 6.6,
+      "total": 23.02
+    },
+    "temps_reponse_agent_s": {
+      "n": 7,
+      "moyenne": 2.87,
+      "mediane": 2.15,
+      "ecart_type": 1.97,
+      "p90": 5.0,
+      "min": 0.99,
+      "max": 7.38,
+      "total": 20.1
+    },
+    "temps_reponse_client_s": {
+      "n": 11,
+      "moyenne": 2.5,
+      "mediane": 2.29,
+      "ecart_type": 2.35,
+      "p90": 6.6,
+      "min": 0.49,
+      "max": 7.44,
+      "total": 27.46
+    },
+    "evolution": {
+      "fenetre_s": 5.0,
+      "temps_s": [
+        2.5,
+        7.5,
+        12.5,
+        17.5,
+        22.5,
+        27.5,
+        32.5,
+        37.5,
+        42.5,
+        47.5,
+        52.5,
+        57.5,
+        62.5,
+        67.5,
+        72.5
+      ],
+      "pct_parole_agent": [
+        72.6,
+        21.4,
+        65.8,
+        3.8,
+        56.0,
+        32.4,
+        0.0,
+        55.6,
+        91.6,
+        73.4,
+        37.2,
+        0.0,
+        72.6,
+        0.0,
+        0.0
+      ],
+      "pct_parole_client": [
+        0.0,
+        34.8,
+        40.2,
+        78.2,
+        0.0,
+        0.0,
+        35.4,
+        43.8,
+        0.0,
+        36.6,
+        0.0,
+        75.4,
+        0.0,
+        78.2,
+        0.0
+      ],
+      "pct_silence": [
+        27.4,
+        43.8,
+        16.0,
+        18.0,
+        44.0,
+        67.6,
+        64.6,
+        19.0,
+        8.4,
+        10.2,
+        62.8,
+        24.6,
+        27.4,
+        21.8,
+        100.0
+      ]
+    },
+    "tendance_pct_par_min": {
+      "parole_agent": -21.45,
+      "parole_client": 3.69,
+      "silence": 14.79
+    }
+  },
+  "seuils_vad": {
+    "agent": {
+      "ITL_db": -42.405,
+      "ITU_db": -36.405,
+      "IZCT": 0.438,
+      "noise_db": -48.405,
+      "noise_std_db": 0.22,
+      "noise_zcr": 0.375,
+      "noise_zcr_std": 0.032,
+      "speech_peak_db": -15.678,
+      "crosstalk_segments_removed": 1
+    },
+    "client": {
+      "ITL_db": -43.399,
+      "ITU_db": -37.399,
+      "IZCT": 0.45,
+      "noise_db": -49.399,
+      "noise_std_db": 0.21,
+      "noise_zcr": 0.45,
+      "noise_zcr_std": 0.031,
+      "speech_peak_db": -16.35,
+      "crosstalk_segments_removed": 0
+    }
+  },
+  "chronologie": {
+    "agent_seul": [
+      [
+        0.53,
+        3.01
+      ],
+      [
+        3.58,
+        4.73
+      ],
+      [
+        8.93,
+        12.01
+      ],
+      [
+        14.82,
+        15.19
+      ],
+      [
+        22.2,
+        26.62
+      ],
+      [
+        37.58,
+        39.17
+      ],
+      [
+        39.73,
+        44.22
+      ],
+      [
+        44.64,
+        46.1
+      ],
+      [
+        48.44,
+        51.86
+      ],
+      [
+        60.5,
+        62.99
+      ],
+      [
+        63.55,
+        64.69
+      ]
+    ],
+    "client_seul": [
+      [
+        5.3,
+        7.04
+      ],
+      [
+        12.81,
+        13.72
+      ],
+      [
+        15.68,
+        19.59
+      ],
+      [
+        33.22,
+        34.99
+      ],
+      [
+        35.39,
+        36.66
+      ],
+      [
+        46.61,
+        47.43
+      ],
+      [
+        55.35,
+        57.09
+      ],
+      [
+        57.48,
+        59.51
+      ],
+      [
+        65.28,
+        69.19
+      ]
+    ],
+    "chevauchement": [
+      [
+        13.72,
+        14.82
+      ],
+      [
+        36.66,
+        37.58
+      ],
+      [
+        47.43,
+        48.44
+      ]
+    ],
+    "dead_air": [
+      [
+        26.62,
+        33.22
+      ],
+      [
+        51.86,
+        55.35
+      ]
+    ]
+  }
+}

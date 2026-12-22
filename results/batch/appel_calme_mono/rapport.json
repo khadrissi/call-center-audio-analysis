@@ -1,0 +1,258 @@
+{
+  "fichier": "data/appel_calme_mono.wav",
+  "mode": "mono+diarisation",
+  "indicateurs": {
+    "duree_appel_s": 54.8,
+    "temps_parole_agent_s": 22.6,
+    "temps_parole_client_s": 19.0,
+    "pct_parole_agent": 41.3,
+    "pct_parole_client": 34.7,
+    "part_agent_dans_conversation": 54.3,
+    "ratio_talk_to_listen_agent": 1.19,
+    "silence_mutuel_s": 13.1,
+    "pct_silence": 24.0,
+    "chevauchement_s": null,
+    "pct_chevauchement": null,
+    "nb_dead_air": 0,
+    "duree_dead_air_s": 0.0,
+    "plus_long_silence_s": 1.1,
+    "nb_tours_de_parole": 13,
+    "nb_interventions_agent": 8,
+    "nb_interventions_client": 10,
+    "duree_moy_intervention_agent_s": 2.8,
+    "duree_moy_intervention_client_s": 1.9,
+    "plus_long_monologue_agent_s": 4.4,
+    "interruptions_par_agent": null,
+    "interruptions_par_client": null,
+    "temps_reponse_moyen_agent_s": 1.91,
+    "energie_moy_agent_db": -20.2,
+    "tendance_energie_agent_db_par_min": -1.11,
+    "energie_moy_client_db": -21.0,
+    "tendance_energie_client_db_par_min": -1.45,
+    "mode": "mono+diarisation",
+    "score_qualite": 100
+  },
+  "score_qualite": 100,
+  "alertes": [],
+  "dynamique": {
+    "equilibre_parole": "équilibré",
+    "rythme": "normal",
+    "tension": "fluide",
+    "signes": [],
+    "qualite_globale": "fluide"
+  },
+  "synthese_textuelle": [
+    "Appel de 54,8 s analysé en mode mono+diarisation.",
+    "Pourcentage de parole : agent 41,3 % (22,6 s), client 34,7 % (19,0 s) ; le silence représente 24,0 % de l'appel.",
+    "Silences : 19 pauses, durée médiane 0,66 s, la plus longue 1,1 s. Aucun blanc prolongé.",
+    "L'agent met en moyenne 1,91 s à répondre (médiane 0,91 s, pire cas 5,1 s).",
+    "13 tours de parole ; interruptions non mesurables en mono.",
+    "Énergie de la voix du client : en baisse (-1,45 dB/min).",
+    "Dynamique : échange équilibré, rythme normal, tension fluide.",
+    "Qualité globale fluide : score 100/100."
+  ],
+  "statistiques": {
+    "interventions_agent_s": {
+      "n": 8,
+      "moyenne": 2.83,
+      "mediane": 2.75,
+      "ecart_type": 1.08,
+      "p90": 4.41,
+      "min": 1.4,
+      "max": 4.41,
+      "total": 22.62
+    },
+    "interventions_client_s": {
+      "n": 10,
+      "moyenne": 1.9,
+      "mediane": 1.79,
+      "ecart_type": 0.73,
+      "p90": 2.35,
+      "min": 1.13,
+      "max": 3.83,
+      "total": 19.0
+    },
+    "pauses_silence_mutuel_s": {
+      "n": 19,
+      "moyenne": 0.69,
+      "mediane": 0.66,
+      "ecart_type": 0.18,
+      "p90": 0.94,
+      "min": 0.41,
+      "max": 1.06,
+      "total": 13.13
+    },
+    "temps_reponse_agent_s": {
+      "n": 10,
+      "moyenne": 1.91,
+      "mediane": 0.91,
+      "ecart_type": 1.54,
+      "p90": 3.68,
+      "min": 0.53,
+      "max": 5.1,
+      "total": 19.14
+    },
+    "temps_reponse_client_s": {
+      "n": 7,
+      "moyenne": 1.12,
+      "mediane": 0.66,
+      "ecart_type": 0.97,
+      "p90": 1.96,
+      "min": 0.57,
+      "max": 3.46,
+      "total": 7.81
+    },
+    "evolution": {
+      "fenetre_s": 5.0,
+      "temps_s": [
+        2.5,
+        7.5,
+        12.5,
+        17.5,
+        22.5,
+        27.5,
+        32.5,
+        37.5,
+        42.5,
+        47.5,
+        52.5
+      ],
+      "pct_parole_agent": [
+        49.6,
+        45.4,
+        15.0,
+        23.6,
+        4.4,
+        76.8,
+        61.0,
+        34.4,
+        32.4,
+        36.0,
+        77.7
+      ],
+      "pct_parole_client": [
+        23.0,
+        30.8,
+        54.4,
+        62.4,
+        74.4,
+        4.8,
+        19.4,
+        39.6,
+        31.0,
+        40.2,
+        0.0
+      ],
+      "pct_silence": [
+        27.4,
+        23.8,
+        30.6,
+        14.0,
+        21.2,
+        18.4,
+        19.6,
+        26.0,
+        36.6,
+        23.8,
+        22.3
+      ]
+    },
+    "tendance_pct_par_min": {
+      "parole_agent": 25.44,
+      "parole_client": -27.08,
+      "silence": 1.63
+    }
+  },
+  "seuils_vad": {
+    "mixte": {
+      "ITL_db": -39.408,
+      "ITU_db": -33.408,
+      "IZCT": 0.424,
+      "noise_db": -45.408,
+      "noise_std_db": 0.288,
+      "noise_zcr": 0.354,
+      "noise_zcr_std": 0.035,
+      "speech_peak_db": -14.822
+    }
+  },
+  "chronologie": {
+    "agent_seul": [
+      [
+        0.53,
+        3.01
+      ],
+      [
+        7.73,
+        10.75
+      ],
+      [
+        18.82,
+        20.22
+      ],
+      [
+        26.16,
+        30.57
+      ],
+      [
+        30.98,
+        33.46
+      ],
+      [
+        38.28,
+        41.3
+      ],
+      [
+        44.68,
+        46.08
+      ],
+      [
+        49.28,
+        53.69
+      ]
+    ],
+    "client_seul": [
+      [
+        3.58,
+        4.73
+      ],
+      [
+        5.41,
+        6.95
+      ],
+      [
+        11.71,
+        13.72
+      ],
+      [
+        14.29,
+        18.12
+      ],
+      [
+        20.87,
+        22.64
+      ],
+      [
+        23.05,
+        25.24
+      ],
+      [
+        34.03,
+        35.16
+      ],
+      [
+        35.88,
+        37.7
+      ],
+      [
+        42.24,
+        43.79
+      ],
+      [
+        46.74,
+        48.75
+      ]
+    ],
+    "chevauchement": [],
+    "dead_air": []
+  }
+}
